@@ -10,9 +10,11 @@
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap"
       rel="stylesheet"
     />
+    <link rel="icon" type="image/png" href="img/favicon.png" />
   </head>
   <body>
-    <!-- Шапка -->
+    <a id="top"></a>
+    <!-- ___________________________________________________________Шапка___________________________________________________________ -->
     <header class="header">
       <div class="container">
         <div class="logo"><img src="img/logo.jpg" alt="QFood Logo" /></div>
@@ -21,8 +23,8 @@
             <li><a href="#" class="active">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#features">Features</a></li>
-            <li><a href="#">Download</a></li>
-            <li><a href="#">Recipes</a></li>
+            <li><a href="#download">Download</a></li>
+            <li><a href="#recipes">Recipes</a></li>
             <li><a href="#">Log In</a></li>
             <li><button class="signup">Sign Up</button></li>
           </ul>
@@ -30,7 +32,7 @@
       </div>
     </header>
 
-    <!-- Основний контент -->
+    <!-- ___________________________________________________________Основний контент___________________________________________________________ -->
     <main class="main">
       <!-- Герой -->
       <section class="hero">
@@ -52,13 +54,13 @@
           </div>
         </div>
       </section>
-      <!-- Секція About -->
-      <section class="about">
+      <!-- ___________________________________________________________Секція About___________________________________________________________ -->
+      <section class="about" id="about">
         <div class="container">
           <div class="about-content">
             <img src="img/about.jpg" alt="Різні страви" class="about-image" />
             <div class="about-text">
-              <p id="about">About Us</p>
+              <p id="about-us">ABOUT US</p>
               <h2>Every Meal is a <br />Happy Meal.</h2>
               <p>
                 There are a lot of ways you can go with your <br />tagline if
@@ -69,11 +71,11 @@
           </div>
         </div>
       </section>
-      <!-- Features Section -->
-      <section class="features">
+      <!-- ___________________________________________________________Features Section___________________________________________________________ -->
+      <section class="features" id="features">
         <div class="container">
           <div class="feature-header">
-            <p id="features">FEATURES</p>
+            <p id="features1">FEATURES</p>
             <h2 class="feature-title">Our Awesome Services</h2>
           </div>
           <div class="feature-items">
@@ -102,6 +104,139 @@
           </div>
         </div>
       </section>
+
+      <!-- ___________________________________________________________Download___________________________________________________________ -->
+      <section class="download" id="download">
+        <div class="container">
+          <div class="download-text">
+            <div class="download-header">
+              <p id="download-label">DOWNLOAD</p>
+              <h2 class="download-title">Get the QFood App <br />Just now</h2>
+            </div>
+            <div class="download-content">
+              <p>
+                The brand has built a loyal following, largely because of its
+                transparency and the streamlined ordering process it offers its
+                customers.
+              </p>
+            </div>
+          </div>
+          <img
+            src="img/app-image.jpg"
+            alt="Телефони з додатком"
+            class="app-image"
+          />
+        </div>
+      </section>
+      <!-- ___________________________________________________________Recipes Section___________________________________________________________ -->
+      <article class="recipes" id="recipes">
+        <div class="container">
+          <div class="recipes-header">
+            <p id="recipes-label">RECIPES</p>
+            <h2 class="recipes-title">Choose Your Favourite Food</h2>
+          </div>
+
+          <div class="recipes-items">
+            <!-- Recipe Card -->
+            <div class="recipe-card">
+              <div class="recipe-image">
+                <img src="img/recipe1.jpg" alt="Franch Pazta" />
+                <span class="price">$9.40</span>
+              </div>
+              <h3>Franch Pazta</h3>
+              <p>The only thing we love more than with food is you.</p>
+              <button class="btn_order">Order Now</button>
+            </div>
+
+            <div class="recipe-card">
+              <div class="recipe-image">
+                <img src="img/recipe2.jpg" alt="Chicken Masala" />
+                <span class="price">$8.38</span>
+              </div>
+              <h3>Chicken Masala</h3>
+              <p>The only thing we’re serious about is food. Eat drink love.</p>
+              <button class="btn_order">Order Now</button>
+            </div>
+
+            <div class="recipe-card">
+              <div class="recipe-image">
+                <img src="img/recipe3.jpg" alt="Kacchi Biriani" />
+                <span class="price">$11.40</span>
+              </div>
+              <h3>Kacchi Biriani</h3>
+              <p>Come sit with us. Take a trip to chow town hasty and tasty.</p>
+              <button class="btn_order">Order Now</button>
+            </div>
+          </div>
+        </div>
+      </article>
     </main>
+    <!-- ___________________________________________________________Footer___________________________________________________________ -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <!-- Логотип і соцмережі -->
+          <div class="footer-logo">
+            <div class="footer-logo">
+              <img src="img/logo.jpg" alt="QFood Logo" />
+            </div>
+            <p>
+              Lorem ipsum dolor sit amet, <br />
+              consectetur elit.
+            </p>
+            <div class="social-icons">
+              <a href="#facebook"><i class="fa fa-facebook"></i></a>
+              <a href="#twitter"><i class="fa fa-twitter"></i></a>
+              <a href="#iinstagram"><i class="fa fa-instagram"></i></a>
+              <a href="#linkedin"><i class="fa fa-linkedin"></i></a>
+            </div>
+          </div>
+
+          <!-- Меню -->
+          <div class="footer-menu">
+            <h3>Our Menu</h3>
+            <ul>
+              <li><a href="#Breakfast">Breakfast</a></li>
+              <li><a href="#Lunch">Lunch</a></li>
+              <li><a href="#Dinner">Dinner</a></li>
+              <li><a href="#Snacks">Snacks</a></li>
+            </ul>
+          </div>
+
+          <!-- Корисні посилання -->
+          <div class="footer-links">
+            <h3>Useful Link</h3>
+            <ul>
+              <li><a href="#Services">Services</a></li>
+              <li><a href="#Support">Support</a></li>
+              <li><a href="#Conditions">Conditions</a></li>
+              <li><a href="#Security">Security</a></li>
+            </ul>
+          </div>
+
+          <!-- Контакти -->
+          <div class="footer-contact">
+            <h3>Stay Connected</h3>
+            <form class="subscribe-form">
+              <input type="email" placeholder="Email Address" required />
+              <button type="submit">
+                <i class="fa fa-arrow-right"></i>
+              </button>
+            </form>
+
+            <p><i class="fa fa-phone"></i> Call 1 (500) 258-2654</p>
+            <p><i class="fa fa-envelope"></i> Support@foodrs.net</p>
+          </div>
+        </div>
+
+        <!-- Низ футера -->
+        <div class="footer-bottom">
+          <p>Created with figma. By Towshif Mahir - 2021</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ___________________________________________________________Scroll to Top Button___________________________________________________________ -->
+    <a href="#top" class="scroll-top-btn"></a>
   </body>
 </html>
