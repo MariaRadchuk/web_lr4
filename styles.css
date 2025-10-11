@@ -1,6 +1,5 @@
 :root {
   --background-color: #ffe6d9;
-  --triangle-color: #faceb9;
   --button-gradient-start: #f6762c;
   --button-gradient-end: #c65311;
   --font-family: "Poppins", sans-serif;
@@ -32,32 +31,58 @@ body {
 }
 
 .container {
-  width: 1400px;
+  width: 1160px;
   margin: 0 auto;
   position: relative;
-  height: 80px;
+  height: auto;
 }
 
-/* ___________________________________________________________Шапка___________________________________________________________ */
+/*-------------------------------------------------- Шапка --------------------------------------------------*/
 .header {
   background: var(--background-color);
   padding: 10px 107px;
   width: 1400px;
   position: relative;
-}
-
-.logo {
-  position: absolute;
-}
-.logo img {
-  width: 116px;
-  height: 78px;
+  z-index: 5;
 }
 
 .menu {
   position: absolute;
   top: 30px;
   left: 400px;
+  z-index: 10;
+}
+
+.signup {
+  background: linear-gradient(
+    to bottom,
+    var(--button-gradient-start),
+    var(--button-gradient-end)
+  );
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  font-family: var(--font-family);
+  font-weight: var(--font-weight-regular);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-base);
+  letter-spacing: var(--letter-spacing);
+  cursor: pointer;
+  border-radius: 10px;
+  transition: background 0.5s ease, transform 0.3s;
+  top: 20px;
+  right: 107px;
+  z-index: 10;
+}
+
+.logo {
+  top: 10px;
+  left: 107px;
+}
+
+.logo img {
+  width: 116px;
+  height: 78px;
 }
 
 .menu ul {
@@ -95,40 +120,19 @@ body {
   color: #f6762c;
 }
 
-.signup {
-  background: linear-gradient(
-    to bottom,
-    var(--button-gradient-start),
-    var(--button-gradient-end)
-  );
-  color: #fff;
-  border: none;
-  padding: 10px 20px;
-  font-family: var(--font-family);
-  font-weight: var(--font-weight-regular);
-  font-size: var(--font-size-base);
-  line-height: var(--line-height-base);
-  letter-spacing: var(--letter-spacing);
-  cursor: pointer;
-  border-radius: 10px;
-  transition: background 0.5s ease, color 0.5s ease, transform 0.3s;
-}
-
 .signup:hover {
   background: linear-gradient(to bottom, #e07b2e, #a5440e);
   transform: translateY(-3px);
 }
 
-/* ___________________________________________________________Герой-блок___________________________________________________________ */
+/*-------------------------------------------------- Герой-блок --------------------------------------------------*/
 .hero {
   padding: 60px 0;
   min-height: 600px;
   position: relative;
   width: 1400px;
   background: var(--background-color);
-  top: 0;
   margin-top: -10px;
-  position: relative;
 }
 
 .hero .container {
@@ -136,10 +140,10 @@ body {
   align-items: flex-start;
   justify-content: center;
   flex-wrap: wrap;
-  text-align: center;
   width: 1160px;
   padding-top: 20px;
   align-items: center;
+  transition: all 0.3s ease;
 }
 
 .hero-text {
@@ -206,7 +210,7 @@ body {
   letter-spacing: var(--letter-spacing);
   cursor: pointer;
   border-radius: 10px;
-  transition: background 0.5s ease, color 0.5s ease, transform 0.3s;
+  transition: background 0.5s ease, transform 0.3s;
 }
 
 .btn:hover {
@@ -226,47 +230,15 @@ body {
   height: auto;
 }
 
-.hero::before {
-  content: "";
-  position: absolute;
-  top: -80px; /* заходить на header */
-  right: 0;
-  width: 0;
-  height: 0;
-  border-style: solid;
-  border-width: 0 0 620px 680px;
-  border-color: transparent transparent var(--triangle-color) transparent;
-  z-index: 0; /* фон трикутника */
-}
-
-.hero::after {
-  content: "";
-  position: absolute;
-  top: -80px;
-  right: 0;
-  width: 960px;
-  height: 3px;
-  background: #fff;
-  transform-origin: top right;
-  transform: rotate(-42.3deg);
-  z-index: 0.5;
-}
-
 .hero-text,
 .hero-image {
   position: relative;
   z-index: 1;
 }
-.hero::before {
-  top: -20px;
-}
-.hero::after {
-  top: -20px;
-}
 
-/* ___________________________________________________________About___________________________________________________________ */
+/*-------------------------------------------------- About --------------------------------------------------*/
 .about {
-  padding: 0px 0;
+  padding: 60px 0;
   background: #fff;
 }
 
@@ -285,6 +257,7 @@ body {
 .about-text {
   margin-left: 150px;
 }
+
 .about h2 {
   margin-bottom: 20px;
   font-family: var(--font-family);
@@ -313,21 +286,21 @@ body {
   cursor: pointer;
   font-size: 23px;
   border: none;
-  transition: background 0.5s ease, color 0.5s ease, transform 0.3s;
+  transition: background 0.5s ease, transform 0.3s;
 }
 
 .btn_about:hover {
   background: linear-gradient(to bottom, #150f0b, #a5440e);
   color: #fff;
-  transform: translateY(-3px); /* піднімає кнопку */
+  transform: translateY(-3px);
 }
 
-/* ___________________________________________________________Features___________________________________________________________ */
+/*-------------------------------------------------- Features --------------------------------------------------*/
 .features {
   padding: 60px 0;
   background: #fff;
   width: 1400px;
-  margin-top: 400px;
+  margin-top: 60px;
 }
 
 .features .container {
@@ -402,11 +375,11 @@ body {
   margin-bottom: 20px;
 }
 
-/* ___________________________________________________________Download___________________________________________________________ */
+/*-------------------------------------------------- Download --------------------------------------------------*/
 .download {
-  padding: 80px 0;
+  padding: 60px 0;
   background: #fff;
-  margin-top: 450px;
+  margin-top: 60px;
 }
 
 .download .container {
@@ -457,12 +430,12 @@ body {
   height: auto;
 }
 
-/* ___________________________________________________________Recipes___________________________________________________________ */
+/*-------------------------------------------------- Recipes --------------------------------------------------*/
 .recipes {
-  padding: 80px 0;
+  padding: 60px 0;
   background: #fff;
   width: 1400px;
-  margin-top: 140px;
+  margin-top: 60px;
 }
 
 .recipes .container {
@@ -504,7 +477,7 @@ body {
   text-align: center;
   position: relative;
   background: rgba(246, 118, 44, 0.02);
-  transition: 0.3s;
+  transition: box-shadow 0.3s;
 }
 
 .recipe-card:hover {
@@ -549,8 +522,6 @@ body {
   font-weight: var(--font-weight-regular);
   font-size: 16px;
   text-align: center;
-
-  font-size: 16px;
   margin-bottom: 20px;
 }
 
@@ -561,8 +532,6 @@ body {
   padding: 10px 20px;
   border-radius: 8px;
   cursor: pointer;
-  transition: 0.3s;
-  font-size: 16px;
   transition: background 0.5s ease, color 0.5s ease, border 0.5s ease;
 }
 
@@ -577,17 +546,21 @@ body {
   border: none;
 }
 
-/* ___________________________________________________________Footer___________________________________________________________ */
+/*-------------------------------------------------- Footer --------------------------------------------------*/
 .footer {
-  background: #ffe6d9;
-  margin-top: 500px;
+  background: var(--background-color);
+  margin-top: 60px;
   width: 100%;
   min-height: 370px;
   padding: 40px 0 20px;
 }
+
 .footer-logo img {
   max-width: 100px;
   margin-top: -40px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .footer-content {
@@ -596,6 +569,7 @@ body {
   flex-wrap: wrap;
   width: 1160px;
   margin: 0 auto;
+  gap: 20px;
 }
 
 .footer-logo p {
@@ -604,6 +578,12 @@ body {
   font-family: var(--font-family);
   font-weight: var(--font-weight-regular);
   font-size: 16px;
+  text-align: center;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
 }
 
 .social-icons a {
@@ -616,11 +596,12 @@ body {
   text-align: center;
   line-height: 36px;
   margin-right: 10px;
-  transition: 0.3s;
+  transition: background 0.3s ease, transform 0.3s ease;
 }
 
 .social-icons a:hover {
   background: #c65311;
+  transform: scale(1.1);
 }
 
 .footer-menu,
@@ -636,6 +617,7 @@ body {
   font-family: var(--font-family);
   font-weight: 500;
   font-size: 20px;
+  text-align: center;
 }
 
 .footer ul {
@@ -649,7 +631,7 @@ body {
 .footer ul li a {
   color: #666;
   text-decoration: none;
-  transition: color 0.3s;
+  transition: color 0.3s ease;
   font-family: var(--font-family);
   font-weight: var(--font-weight-regular);
   font-size: 16px;
@@ -679,29 +661,36 @@ body {
   padding-top: 15px;
   color: #666;
   font-size: 14px;
-  width: 1170px; /* обмежуємо довжину лінії */
+  width: 1170px;
 }
 
 .footer-bottom p {
   color: #666;
   font-size: 14px;
 }
+
 .subscribe-form {
   position: relative;
   width: 100%;
   max-width: 380px;
-  display: flex;
-  margin-bottom: 15px;
+  margin: 0 auto 15px;
+  display: block;
 }
 
 .subscribe-form input {
   width: 100%;
-  padding: 10px 50px 10px 5px;
+  padding: 10px 50px 10px 10px;
   border: none;
   outline: none;
   border-radius: 8px;
   font-size: 14px;
   box-sizing: border-box;
+  transition: box-shadow 0.3s ease;
+  display: block;
+}
+
+.subscribe-form input:focus {
+  box-shadow: 0 0 8px rgba(246, 118, 44, 0.3);
 }
 
 .subscribe-form button {
@@ -719,8 +708,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: background 0.3s;
-  padding: 0;
+  transition: background 0.3s ease;
 }
 
 .subscribe-form button:hover {
@@ -731,13 +719,17 @@ body {
   font-size: 16px;
   color: #fff;
 }
+.subscribe-form button i {
+  font-size: 16px;
+  color: #fff;
+}
 
 /* Плавний скролл */
 html {
   scroll-behavior: smooth;
 }
 
-/* ___________________________________________________________Кнопка вгору___________________________________________________________ */
+/* Кнопка вгору */
 .scroll-top-btn {
   position: fixed;
   bottom: 40px;
@@ -774,4 +766,329 @@ html {
 
 .scroll-top-btn:hover::before {
   transform: rotate(135deg) translateY(-2px);
+}
+
+/* -------------------------------------------------- Планшет (768px–1199px) --------------------------------------------------*/
+@media (max-width: 1199px) {
+  :root {
+    --font-size-base: 16px;
+    --font-size-heading: 32px;
+  }
+
+  body,
+  .header,
+  .hero,
+  .features,
+  .download,
+  .recipes {
+    width: 100%;
+  }
+
+  .container {
+    width: 90%;
+    height: auto;
+  }
+
+  .header {
+    padding: 10px 5%;
+  }
+
+  .logo {
+    position: static;
+    text-align: center;
+  }
+
+  .menu {
+    position: static;
+    text-align: center;
+  }
+
+  .menu ul {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .menu li {
+    margin: 10px 15px;
+  }
+
+  .signup {
+    position: static;
+    display: block;
+    margin: 10px auto;
+  }
+
+  .hero {
+    min-height: 400px;
+    padding: 40px 0;
+  }
+
+  .hero .container {
+    width: 90%;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-text {
+    max-width: 80%;
+    padding: 0;
+    margin-bottom: 20px;
+  }
+
+  .hero-image {
+    max-width: 80%;
+    text-align: center;
+  }
+
+  .about {
+    padding: 40px 0;
+  }
+
+  .about-content {
+    flex-direction: column;
+    gap: 40px;
+    max-height: none;
+  }
+
+  .about-image {
+    max-width: 80%;
+  }
+
+  .about-text {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .features {
+    padding: 40px 0;
+    margin-top: 40px;
+  }
+
+  .features .container {
+    width: 90%;
+  }
+
+  .features .feature-item {
+    max-width: 45%;
+    margin-bottom: 20px;
+  }
+
+  .download {
+    padding: 40px 0;
+    margin-top: 40px;
+  }
+
+  .download .container {
+    width: 90%;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .download .app-image {
+    max-width: 80%;
+  }
+
+  .recipes {
+    padding: 40px 0;
+    margin-top: 40px;
+  }
+
+  .recipes .container {
+    width: 90%;
+  }
+
+  .recipe-card {
+    max-width: 45%;
+  }
+
+  .footer {
+    padding: 40px 0;
+    margin-top: 40px;
+  }
+
+  .footer-content {
+    width: 90%;
+  }
+
+  .footer-bottom {
+    width: 90%;
+  }
+
+  .footer-logo img {
+    max-width: 90px;
+  }
+
+  .footer-logo p {
+    font-size: 14px;
+  }
+
+  .footer-menu,
+  .footer-links,
+  .footer-contact {
+    min-width: 180px;
+  }
+
+  .footer h3 {
+    font-size: 18px;
+  }
+
+  .footer ul {
+    text-align: center;
+  }
+}
+
+/* -------------------------------------------------- Смартфон (≤767px) --------------------------------------------------*/
+@media (max-width: 767px) {
+  :root {
+    --font-size-base: 14px;
+    --font-size-heading: 24px;
+  }
+
+  body,
+  .header,
+  .hero,
+  .features,
+  .download,
+  .recipes {
+    width: 100%;
+  }
+
+  .container {
+    width: 90%;
+    height: auto;
+  }
+
+  .header {
+    padding: 10px 3%;
+  }
+
+  .logo img {
+    width: 80px;
+    height: auto;
+  }
+
+  .menu ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu li {
+    margin: 5px 0;
+  }
+
+  .signup {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+
+  .hero {
+    padding: 20px 0;
+    min-height: auto;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .hero-image {
+    max-width: 100%;
+  }
+
+  .about {
+    padding: 20px 0;
+  }
+
+  .about-image {
+    max-width: 100%;
+  }
+
+  .about-text {
+    margin-left: 0;
+  }
+
+  .btn_about {
+    font-size: 18px;
+    padding: 8px 16px;
+  }
+
+  .features {
+    padding: 20px 0;
+    margin-top: 20px;
+  }
+
+  .features .feature-item {
+    max-width: 100%;
+  }
+
+  .features .feature-item img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .download {
+    padding: 20px 0;
+    margin-top: 20px;
+  }
+
+  .download .app-image {
+    max-width: 100%;
+  }
+
+  .recipes {
+    padding: 20px 0;
+    margin-top: 20px;
+  }
+
+  .recipe-image img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .recipe-image .price {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+
+  .btn_order {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+
+  .footer {
+    margin-top: 20px;
+    padding: 20px 0;
+  }
+
+  .footer-menu,
+  .footer-links,
+  .footer-contact {
+    min-width: 100%;
+    text-align: center;
+  }
+
+  .subscribe-form {
+    max-width: 100%;
+    margin: 0 auto 15px;
+  }
+
+  .footer-bottom {
+    width: 90%;
+    width: 90%;
+    font-size: 12px;
+  }
+
+  .scroll-top-btn {
+    width: 40px;
+    height: 40px;
+    bottom: 10px;
+    right: 10px;
+  }
+
+  .footer-content {
+    width: 90%;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
 }
